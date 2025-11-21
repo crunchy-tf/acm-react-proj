@@ -19,7 +19,7 @@ Goal: Set up the project structure and client-side navigation.
 2. Install Router: Run `npm install react-router-dom`
 3. Setup Router: In `main.jsx`, wrap your <App /> inside <BrowserRouter>.
 4. Navbar: Create `src/components/Navbar.jsx`.
-   - Use the <Link to="/"> component, NOT <a href="/">.
+   - Use the <Link to="/"> component, NOT anchor tag
    - Add links for "Home" and "About".
    - Render this Navbar in `App.jsx`.
 
